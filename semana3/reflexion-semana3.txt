@@ -1,0 +1,10 @@
+El uso de Git es importante porque permite llevar un control ordenado de todos los cambios que se realizan en un proyecto de software.
+Gracias a esto, se puede saber quién hizo un cambio, cuándo lo hizo y por qué razón.
+Esto mejora el trabajo en equipo porque evita errores al sobrescribir archivos.
+También permite volver a versiones anteriores si ocurre un fallo.
+Git ayuda a mantener un historial completo del desarrollo del proyecto.
+Además, facilita la colaboración entre varios desarrolladores al mismo tiempo.
+Sin herramientas como Git sería difícil organizar proyectos grandes.
+El registro de cambios mejora la trazabilidad del software.
+Esto hace que el desarrollo sea más seguro y profesional.
+Por eso Git es una herramienta fundamental en la ingeniería de software.
